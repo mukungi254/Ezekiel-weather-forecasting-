@@ -1,2 +1,3 @@
-# Ezekiel-weather-forecasting-
-"my first weather forecasting project"
+index.html
+style.css
+script.js
